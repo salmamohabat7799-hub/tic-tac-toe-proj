@@ -2,12 +2,13 @@ const urlParams = new URLSearchParams(window.location.search);
 const roomId = urlParams.get("room") || "defaultRoom";
 const gameRef = firebase.database().ref("game/" + roomId);
 
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+// ✅ Firebase config with databaseURL added
 const firebaseConfig = {
   apiKey: "AIzaSyCob4OCYyiWDqDF_z-VSVNc7Mf0157dDvM",
   authDomain: "tic-tac-toe-game-a7a01.firebaseapp.com",
+  databaseURL: "https://tic-tac-toe-game-a7a01-default-rtdb.firebaseio.com",
   projectId: "tic-tac-toe-game-a7a01",
-  storageBucket: "tic-tac-toe-game-a7a01.firebasestorage.app",
+  storageBucket: "tic-tac-toe-game-a7a01.appspot.com",
   messagingSenderId: "110826800500",
   appId: "1:110826800500:web:05fb9d5092166ded04d821",
   measurementId: "G-LB24X9CFG3"
